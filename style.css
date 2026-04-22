@@ -1,24 +1,26 @@
-/* ── CSS Variables ─────────────────────────────────────────────────────────── */
+/* ── CSS Variables (Positiva ARL Brand Colors) ────────────────────────────── */
 :root {
-  --green-primary: #00A550;
-  --green-dark: #007A3D;
-  --green-darker: #005A2D;
-  --green-light: #E6F7EF;
-  --green-mid: #4DC68A;
-  --accent-gold: #F5A623;
+  /* Positiva official palette — extraído de positiva.gov.co */
+  --green-primary: #FF7500;       /* Positiva orange secundario = brand principal */
+  --green-dark: #173748;          /* Positiva navy primary */
+  --green-darker: #0D2333;        /* Positiva text / darkest navy */
+  --green-light: #FAE9DD;         /* Positiva orange tint */
+  --green-mid: #FF9338;           /* Positiva orange accent */
+  --accent-gold: #FFB800;         /* Positiva amber */
+  --navy-mid: #123249;            /* Positiva navy mid */
   --white: #FFFFFF;
-  --off-white: #F0FDF4;
-  --gray-50: #F9FAFB;
-  --gray-100: #F3F4F6;
-  --gray-200: #E5E7EB;
-  --gray-400: #9CA3AF;
-  --gray-600: #4B5563;
-  --gray-700: #374151;
-  --gray-900: #111827;
+  --off-white: #FFF8F3;
+  --gray-50: #F7F7F7;
+  --gray-100: #EDEDED;
+  --gray-200: #D9DCE3;
+  --gray-400: #B3B7C3;
+  --gray-600: #5D6977;
+  --gray-700: #313131;
+  --gray-900: #0D2333;
   --shadow-sm: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
   --shadow-md: 0 4px 12px rgba(0,0,0,0.08), 0 2px 6px rgba(0,0,0,0.05);
-  --shadow-green: 0 4px 20px rgba(0,165,80,0.18);
-  --shadow-hover: 0 8px 28px rgba(0,165,80,0.22);
+  --shadow-green: 0 4px 20px rgba(255,117,0,0.18);
+  --shadow-hover: 0 8px 28px rgba(255,117,0,0.25);
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;
@@ -67,10 +69,10 @@ section:nth-child(even) { background: var(--gray-50); }
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(0,122,61,0.97);
+  background: rgba(23,55,72,0.97);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  box-shadow: 0 2px 16px rgba(0,0,0,0.15);
+  box-shadow: 0 2px 16px rgba(0,0,0,0.2);
   transition: transform 0.3s ease, background 0.3s ease;
 }
 #navbar.hidden { transform: translateY(-100%); }
@@ -136,7 +138,7 @@ section:nth-child(even) { background: var(--gray-50); }
 #hero {
   position: relative;
   min-height: 100vh;
-  background: linear-gradient(135deg, var(--green-darker) 0%, var(--green-dark) 45%, var(--green-primary) 100%);
+  background: linear-gradient(135deg, #0D2333 0%, #173748 50%, #FF7500 100%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -228,19 +230,19 @@ section:nth-child(even) { background: var(--gray-50); }
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: var(--white);
-  color: var(--green-dark);
+  background: var(--green-primary);
+  color: var(--white);
   font-size: 0.9375rem;
   font-weight: 700;
   padding: 14px 32px;
   border-radius: var(--radius-pill);
-  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  box-shadow: 0 4px 20px rgba(255,117,0,0.4);
   transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
 }
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 28px rgba(0,0,0,0.25);
-  background: var(--off-white);
+  box-shadow: 0 8px 28px rgba(255,117,0,0.5);
+  background: #FF9338;
 }
 
 .hero-wave {
@@ -423,8 +425,8 @@ section:nth-child(even) { background: var(--gray-50); }
   flex-shrink: 0;
   margin-top: 2px;
 }
-.cat-PM .card-code { background: var(--green-light); color: var(--green-dark); }
-.cat-PE .card-code { background: rgba(0,90,45,0.1); color: var(--green-darker); }
+.cat-PM .card-code { background: var(--green-light); color: #FF7500; }
+.cat-PE .card-code { background: rgba(23,55,72,0.1); color: var(--green-dark); }
 .cat-PS .card-code { background: var(--gray-100); color: var(--gray-700); }
 
 .card-badge {
@@ -437,8 +439,8 @@ section:nth-child(even) { background: var(--gray-50); }
   flex-shrink: 0;
   margin-top: 2px;
 }
-.cat-PM .card-badge { background: var(--green-primary); color: var(--white); }
-.cat-PE .card-badge { background: var(--green-dark); color: var(--white); }
+.cat-PM .card-badge { background: #FF7500; color: var(--white); }
+.cat-PE .card-badge { background: #173748; color: var(--white); }
 .cat-PS .card-badge { background: var(--gray-700); color: var(--white); }
 
 .card-title {
@@ -653,7 +655,7 @@ section:nth-child(even) { background: var(--gray-50); }
 }
 
 /* ── Statistics ────────────────────────────────────────────────────────────── */
-#estadisticas { background: var(--green-dark); padding: 88px 0; }
+#estadisticas { background: #0D2333; padding: 88px 0; }
 
 .stats-counters {
   display: flex;

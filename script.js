@@ -3,22 +3,22 @@
 const BPA_DATA = [
   {
     layer: 'ESTRATÉGICO',
-    color: '#005A2D',
+    color: '#0D2333',
     items: ['Direccionamiento Estratégico', 'Gestión de la Información', 'Gestión de Riesgos', 'Gestión Jurídica', 'Gestión de las TICs', 'Gestión de Activos']
   },
   {
     layer: 'MISIONAL',
-    color: '#00A550',
+    color: '#173748',
     items: ['Gestión Comercial', 'Gestión del Cliente', 'Gestión Integral del Portafolio', 'Gestión de Reservas y Reaseguros']
   },
   {
     layer: 'APOYO',
-    color: '#4DC68A',
+    color: '#FF7500',
     items: ['Gestión Financiera', 'Gestión Humana', 'Gestión de Abastecimiento']
   },
   {
     layer: 'EVALUACIÓN Y CONTROL',
-    color: '#F5A623',
+    color: '#FF9338',
     items: ['Gestión de Evaluación y Control']
   }
 ];
@@ -366,27 +366,27 @@ const ACTORS_DATA = [
   {
     name: 'Empresa Afiliada',
     desc: 'Empleador cotizante afiliado al sistema ARL',
-    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v14h14V5H5zm3 2h2v2H8V7zm4 0h2v2h-2V7zm4 0h2v2h-2V7zM8 11h2v2H8v-2zm4 0h2v2h-2v-2zm4 0h2v2h-2v-2zM9 15h6v4H9v-4z" fill="#00A550"/></svg>`
+    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v14h14V5H5zm3 2h2v2H8V7zm4 0h2v2h-2V7zm4 0h2v2h-2V7zM8 11h2v2H8v-2zm4 0h2v2h-2v-2zm4 0h2v2h-2v-2zM9 15h6v4H9v-4z" fill="#FF7500"/></svg>`
   },
   {
     name: 'Trabajador',
     desc: 'Beneficiario directo del sistema de riesgos laborales',
-    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="7" r="4" fill="#00A550"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7H4z" fill="#00A550"/></svg>`
+    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="7" r="4" fill="#FF7500"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7H4z" fill="#FF7500"/></svg>`
   },
   {
     name: 'Gestor ARL',
     desc: 'Operador interno de procesos ARL',
-    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="6" r="3.5" fill="#00A550"/><path d="M12 11c-4 0-7 2.5-7 5.5V19h14v-2.5C19 13.5 16 11 12 11z" fill="#00A550"/><rect x="9" y="13" width="6" height="1.5" rx="0.75" fill="#fff"/><rect x="10.5" y="13.5" width="3" height="3.5" rx="0.5" fill="#fff"/></svg>`
+    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="6" r="3.5" fill="#FF7500"/><path d="M12 11c-4 0-7 2.5-7 5.5V19h14v-2.5C19 13.5 16 11 12 11z" fill="#FF7500"/><rect x="9" y="13" width="6" height="1.5" rx="0.75" fill="#fff"/><rect x="10.5" y="13.5" width="3" height="3.5" rx="0.5" fill="#fff"/></svg>`
   },
   {
     name: 'Red Asistencial',
     desc: 'IPS y prestadores de servicios médicos',
-    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-7 3a1 1 0 0 1 1 1v2h2a1 1 0 0 1 0 2h-2v2a1 1 0 0 1-2 0v-2H9a1 1 0 0 1 0-2h2V7a1 1 0 0 1 1-1z" fill="#00A550"/></svg>`
+    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-7 3a1 1 0 0 1 1 1v2h2a1 1 0 0 1 0 2h-2v2a1 1 0 0 1-2 0v-2H9a1 1 0 0 1 0-2h2V7a1 1 0 0 1 1-1z" fill="#FF7500"/></svg>`
   },
   {
     name: 'Médico Laboral',
     desc: 'Calificación y diagnóstico ocupacional',
-    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="6" r="3.5" fill="#00A550"/><path d="M6 20v-2a6 6 0 0 1 12 0v2" fill="none" stroke="#00A550" stroke-width="2"/><circle cx="17" cy="17" r="3" fill="#00A550"/><path d="M16 16v2h2" stroke="#fff" stroke-width="1.2" fill="none"/></svg>`
+    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="6" r="3.5" fill="#FF7500"/><path d="M6 20v-2a6 6 0 0 1 12 0v2" fill="none" stroke="#00A550" stroke-width="2"/><circle cx="17" cy="17" r="3" fill="#FF7500"/><path d="M16 16v2h2" stroke="#fff" stroke-width="1.2" fill="none"/></svg>`
   },
   {
     name: 'Área Financiera',
@@ -401,12 +401,12 @@ const ACTORS_DATA = [
   {
     name: 'Área SST',
     desc: 'Seguridad y Salud en el Trabajo',
-    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.35C16.5 22.15 20 17.25 20 12V6l-8-4z" fill="#00A550"/><path d="M9 12l2 2 4-4" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`
+    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.35C16.5 22.15 20 17.25 20 12V6l-8-4z" fill="#FF7500"/><path d="M9 12l2 2 4-4" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`
   },
   {
     name: 'Alta Dirección',
     desc: 'Gobierno corporativo y decisiones estratégicas',
-    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" fill="#00A550"/></svg>`
+    svg: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" fill="#FF7500"/></svg>`
   }
 ];
 
