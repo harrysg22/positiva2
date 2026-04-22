@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Positiva ARL — Arquitectura de Procesos</title>
+  <meta name="description" content="Proyecto de Arquitectura Empresarial — Análisis de procesos, actores y entidades de Positiva ARL">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2300A550'/%3E%3Cpath d='M16 6C10 6 6 11 6 16c0 4 2.5 7.5 6 9.2V16c0-2.2 1.8-4 4-4s4 1.8 4 4c0 3.5-2 6.5-4.5 8.8C17.2 24.2 26 20.5 26 14c0-4.4-4.5-8-10-8z' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- ── NAVIGATION ────────────────────────────────────────────── -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="16" cy="16" r="16" fill="#4DC68A"/>
+          <path d="M16 6C10 6 6 11 6 16c0 4 2.5 7.5 6 9.2V16c0-2.2 1.8-4 4-4s4 1.8 4 4c0 3.5-2 6.5-4.5 8.8C17.2 24.2 26 20.5 26 14c0-4.4-4.5-8-10-8z" fill="white"/>
+        </svg>
+        <span>Positiva ARL</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#bpa">Mapa BPA</a></li>
+        <li><a href="#procesos">Procesos</a></li>
+        <li><a href="#actores">Actores</a></li>
+        <li><a href="#entidades">Entidades</a></li>
+        <li><a href="#estadisticas">Estadísticas</a></li>
+      </ul>
+      <span class="nav-badge">Arquitectura Empresarial · 2026</span>
+    </div>
+  </nav>
+
+  <!-- ── HERO ──────────────────────────────────────────────────── -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-overline">Universidad &nbsp;·&nbsp; Arquitectura Empresarial &nbsp;·&nbsp; Semestre 8 &nbsp;·&nbsp; 2026</p>
+      <h1>Positiva ARL</h1>
+      <h2>Arquitectura de Procesos</h2>
+      <p class="hero-subtitle">
+        Análisis integral de la estructura de procesos, actores y entidades de la Administradora de Riesgos Laborales más importante de Colombia
+      </p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="37">0</span>
+          <span class="stat-label">Procesos</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="187">0</span>
+          <span class="stat-label">Actividades</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="76">0</span>
+          <span class="stat-label">Sub-procesos</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="10">0</span>
+          <span class="stat-label">Tipos de Actor</span>
+        </div>
+      </div>
+      <a href="#bpa" class="btn-primary">Explorar Arquitectura ↓</a>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ── BPA MAP ────────────────────────────────────────────────── -->
+  <section id="bpa">
+    <div class="container">
+      <div class="section-header">
+        <h2>Mapa de <span>Capacidades BPA</span></h2>
+        <p class="section-id">ENT-14 — Business Process Architecture por capas organizacionales</p>
+      </div>
+      <div id="bpa-map"></div>
+    </div>
+  </section>
+
+  <!-- ── PROCESS EXPLORER ───────────────────────────────────────── -->
+  <section id="procesos">
+    <div class="container">
+      <div class="section-header">
+        <h2><span>Explorador</span> de Procesos</h2>
+        <p class="section-id">ENT-13 · ENT-15 · ENT-16 · ENT-18 — 37 Procesos identificados y descritos</p>
+      </div>
+      <div class="process-controls">
+        <div class="search-wrapper">
+          <input type="text" id="process-search" placeholder="Buscar por código o nombre…" autocomplete="off">
+        </div>
+        <div class="filter-pills" id="filter-pills">
+          <button class="pill active" data-filter="ALL">Todos</button>
+          <button class="pill" data-filter="PM">Misionales (PM)</button>
+          <button class="pill" data-filter="PE">Estratégicos (PE)</button>
+          <button class="pill" data-filter="PS">Soporte (PS)</button>
+        </div>
+        <p class="process-count" id="process-count">Mostrando 37 de 37 procesos</p>
+      </div>
+      <div id="process-grid" class="process-grid"></div>
+    </div>
+  </section>
+
+  <!-- ── ACTORS ─────────────────────────────────────────────────── -->
+  <section id="actores">
+    <div class="container">
+      <div class="section-header">
+        <h2>Actores del <span>Sistema</span></h2>
+        <p class="section-id">ENT-18 — 9 tipos de actores identificados en la arquitectura</p>
+      </div>
+      <div id="actors-grid"></div>
+    </div>
+  </section>
+
+  <!-- ── ENTITIES ───────────────────────────────────────────────── -->
+  <section id="entidades">
+    <div class="container">
+      <div class="section-header">
+        <h2>Modelo de <span>Entidades</span></h2>
+        <p class="section-id">ENT-21 — Catálogo de entidades del ecosistema Positiva ARL</p>
+      </div>
+      <div id="entities-grid"></div>
+    </div>
+  </section>
+
+  <!-- ── STATISTICS ─────────────────────────────────────────────── -->
+  <section id="estadisticas">
+    <div class="container">
+      <div class="section-header light">
+        <h2>Métricas de la Arquitectura</h2>
+        <p class="section-id">Indicadores cuantitativos del proyecto de arquitectura de procesos</p>
+      </div>
+      <div id="stats-counters"></div>
+      <div id="stats-bars"></div>
+      <div id="stats-tech"></div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────────── -->
+  <footer id="footer">
+    <div class="footer-main">
+      <div class="footer-brand footer-col">
+        <div class="brand-row">
+          <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="16" fill="#4DC68A"/>
+            <path d="M16 6C10 6 6 11 6 16c0 4 2.5 7.5 6 9.2V16c0-2.2 1.8-4 4-4s4 1.8 4 4c0 3.5-2 6.5-4.5 8.8C17.2 24.2 26 20.5 26 14c0-4.4-4.5-8-10-8z" fill="white"/>
+          </svg>
+          <span class="brand-name">Positiva ARL</span>
+        </div>
+        <p class="footer-tagline">"Trabajamos por tu bienestar laboral"</p>
+        <p style="font-size:0.775rem;margin-top:8px;color:rgba(255,255,255,0.35)">Positiva Compañía de Seguros S.A.<br>NIT 900.356.977-5 · Colombia</p>
+      </div>
+      <div class="footer-col">
+        <h4>Proyecto Académico</h4>
+        <p>
+          Arquitectura de Procesos — ARL<br>
+          Segunda Entrega (Entregables ENT-13 a ENT-31)<br><br>
+          Materia: Arquitectura Empresarial<br>
+          Semestre 8 · 2026
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Entregables</h4>
+        <p>
+          ENT-13 · Meta Información<br>
+          ENT-14 · Mapa BPA<br>
+          ENT-15 · Descripción de Procesos<br>
+          ENT-16 · Inicio y Fin<br>
+          ENT-18 · Actores<br>
+          ENT-21 · Modelo Entidades<br>
+          ENT-24 · Aplicaciones y Servicios<br>
+          ENT-26 · Indicadores y Métricas
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      Material académico — no oficial de Positiva ARL &nbsp;·&nbsp;
+      <span>Arquitectura Empresarial 2026</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
